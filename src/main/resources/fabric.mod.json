@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "veinminer_xd",
+  "version": "${version}",
+  "name": "VeinMiner XD",
+  "description": "Break connected ores with one successful mine and collect drops automatically.",
+  "authors": ["BillAbil"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.billabil.veinminer.BillsVeinMiner"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
